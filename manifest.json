@@ -1,0 +1,27 @@
+{
+  "slug": "shopee-ads-roas-inventory-sync-guard",
+  "name": "shopee-ads-roas-inventory-sync-guard",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Ads & Inventory Profitability",
+  "pitch_summary": "Automates real-time ad spend throttling by calculating net margin after 20% commission + fixed fees, automatically pausing Shopee Ads campaigns when ROAS falls below the calculated breakeven threshold per SKU.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_sku_cost_basis",
+    "calculate_realtime_net_margin",
+    "throttle_ads_by_breakeven"
+  ],
+  "sample_payload": {
+    "sku_id": "BR-KIT-99281",
+    "cost_price": 45.5,
+    "fixed_fee_per_item": 3.0,
+    "is_frete_gratis_enabled": true,
+    "min_roas_threshold": 4.2,
+    "current_ad_spend_daily": 120.0
+  },
+  "scopes": [
+    "seller.product",
+    "seller.order",
+    "seller.ads"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIeVfbsl4pY4y0cEr9MY0N"
+}
